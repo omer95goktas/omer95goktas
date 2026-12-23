@@ -9,9 +9,9 @@ Balıkesir, Türkiye merkezli **erişilebilirlik odaklı yazılım geliştiriciy
 ## Hakkımda
 
 - **Yazılım ve Erişilebilirlik:** Kişisel web sitem [omergoktas.net](https://www.omergoktas.net) ve uygulama vitrinim [apps.omergoktas.net](https://apps.omergoktas.net) üzerinden geliştirdiğim erişilebilir yazılımları, rehberleri ve deneyimlerimi paylaşıyorum.
-- **Topluluk Çalışmaları:** 8 farklı teknoloji grubunu (*Engelsiz Android, Uygulama Akademisi, Uygulama Akademisi Apple, Bilgi Paylaşım, Ekransız Oyuncular, Software Academy, Windows için Sesli Asistan, Erişilebilir Kariyer Olanakları*) tek çatı altında buluşturan **Bilişimde Erişilebilirlik Topluluğu**'nun kurucusuyum.
-- **Platformlar ve Sivil Toplum:** [Engelsiz Android](https://engelsizandroid.com) platformunun yürütücülüğünü ve **Uygulama Akademisi** projesinin genel sorumluluğunu yürütüyorum; **Körüz Biz Derneği** ve **Engelsiz Erişim Derneği** bünyesinde teknik, eğitim ve farkındalık çalışmalarında aktif görev alıyorum.
-- **Video ve İçerik Üretimi:** Kendi [YouTube kanalımın (@omergoktas-net-tr)](https://www.youtube.com/@omergoktas-net-tr) yanı sıra *Harbi Teknoloji*, *Umudun Kadınları* ve *Ekransız Oyuncular* kanallarında içerik yöneticiliği ve erişilebilir teknoloji anlatımları üretiyorum.
+- **Topluluk Çalışmaları:** Bilgisayar, mobil teknolojiler, yazılım ve dijital erişilebilirlik alanlarındaki paylaşım gruplarını tek çatı altında buluşturan **Bilişimde Erişilebilirlik Topluluğu**'nun kurucusuyum ve topluluk çalışmalarını aktif olarak sürdürüyorum.
+- **Platformlar ve Sivil Toplum:** [Engelsiz Android](https://engelsizandroid.com) platformunun yürütücülüğünü ve **Uygulama Akademisi** projesinin genel sorumluluğunu yürütüyorum; **Engelsiz Erişim Derneği** bünyesindeki komitelerde ve erişilebilirlik farkındalık çalışmalarında aktif görev alıyorum.
+- **Video ve İçerik Üretimi:** Kendi [YouTube kanalımın (@omergoktas-net-tr)](https://www.youtube.com/@omergoktas-net-tr) yanı sıra *Harbi Teknoloji* ve *Umudun Kadınları* kanallarında içerik yöneticiliği ve erişilebilir teknoloji anlatımları üretiyorum.
 
 ---
 
