@@ -2,16 +2,16 @@
 
 > *"Paylaşılmayan bilgi, bilgi değildir."*
 
-Görme engelli kullanıcıların dijital dünyada tam bağımsız ve etkin biçimde yer alabilmesi için **%100 ekran okuyucu uyumlu (NVDA, JAWS, TalkBack, DuyGör)** Android, Windows, Web uygulamaları ve NVDA eklentileri geliştiriyorum.
+Balıkesir, Türkiye merkezli **erişilebilirlik odaklı yazılım geliştiriciyim**. Görme engelli kullanıcıların dijital dünyada tam bağımsız ve etkin biçimde yer alabilmesi için **%100 ekran okuyucu uyumlu (NVDA, JAWS, TalkBack, DuyGör)** Android, Windows, Web uygulamaları ve NVDA eklentileri geliştiriyorum.
 
 ---
 
 ## Hakkımda
 
-- **Yazılım ve Erişilebilirlik:** Kişisel web sitem [omergoktas.net](https://omergoktas.net) ve uygulama vitrinim [apps.omergoktas.net](https://apps.omergoktas.net) üzerinden geliştirdiğim erişilebilir yazılımları, rehberleri ve deneyimlerimi paylaşıyorum.
+- **Yazılım ve Erişilebilirlik:** Kişisel web sitem [omergoktas.net](https://www.omergoktas.net) ve uygulama vitrinim [apps.omergoktas.net](https://apps.omergoktas.net) üzerinden geliştirdiğim erişilebilir yazılımları, rehberleri ve deneyimlerimi paylaşıyorum.
 - **Topluluk Çalışmaları:** 8 farklı teknoloji grubunu (*Engelsiz Android, Uygulama Akademisi, Uygulama Akademisi Apple, Bilgi Paylaşım, Ekransız Oyuncular, Software Academy, Windows için Sesli Asistan, Erişilebilir Kariyer Olanakları*) tek çatı altında buluşturan **Bilişimde Erişilebilirlik Topluluğu**'nun kurucusuyum.
 - **Platformlar ve Sivil Toplum:** [Engelsiz Android](https://engelsizandroid.com) platformunun yürütücülüğünü ve **Uygulama Akademisi** projesinin genel sorumluluğunu yürütüyorum; **Körüz Biz Derneği** ve **Engelsiz Erişim Derneği** bünyesinde teknik, eğitim ve farkındalık çalışmalarında aktif görev alıyorum.
-- **İçerik Üretimi:** *Harbi Teknoloji*, *Umudun Kadınları* ve *Ekransız Oyuncular* YouTube kanallarında içerik yöneticiliği ve anlatım içerikleri üretiyorum.
+- **Video ve İçerik Üretimi:** Kendi [YouTube kanalımın (@omergoktas-net-tr)](https://www.youtube.com/@omergoktas-net-tr) yanı sıra *Harbi Teknoloji*, *Umudun Kadınları* ve *Ekransız Oyuncular* kanallarında içerik yöneticiliği ve erişilebilir teknoloji anlatımları üretiyorum.
 
 ---
 
@@ -32,10 +32,13 @@ Görme engelli kullanıcıların dijital dünyada tam bağımsız ve etkin biçi
 
 ---
 
-## Bağlantılar ve İletişim
+## Bağlantılar, Sosyal Medya ve İletişim
 
 - **Uygulama Vitrini ve İndirme Merkezi:** [https://apps.omergoktas.net](https://apps.omergoktas.net)
-- **Kişisel Web Sitem:** [https://omergoktas.net](https://omergoktas.net)
+- **Kişisel Web Sitem:** [https://www.omergoktas.net](https://www.omergoktas.net)
 - **Engelsiz Android:** [https://engelsizandroid.com](https://engelsizandroid.com)
+- **YouTube:** [youtube.com/@omergoktas-net-tr](https://www.youtube.com/@omergoktas-net-tr)
+- **X (Twitter):** [x.com/omergoktasnet](https://x.com/omergoktasnet)
+- **Instagram:** [instagram.com/omergoktasnet](https://www.instagram.com/omergoktasnet/)
 - **İletişim Formu:** [https://apps.omergoktas.net/iletisim](https://apps.omergoktas.net/iletisim)
 - **E-posta:** [mail@omergoktas.net](mailto:mail@omergoktas.net)
